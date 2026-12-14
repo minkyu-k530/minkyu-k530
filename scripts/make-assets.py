@@ -94,9 +94,9 @@ def header(theme):
     out = []
     add = out.append
     add(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
-        f'role="img" aria-label="Jung Minkyu (정민규), developer across servers, the web and games">')
+        f'role="img" aria-label="Jung Minkyu (정민규), developer who keeps servers running">')
 
-    tagline = "Turning my ideas into worlds other people can step into."
+    tagline = "Bring it back first. Find the cause. Make the check automatic."
     tx, ty, tsize = 72, 236, 19
     adv = advances(tagline, "Regular", tsize)
     stops = [0.0]
@@ -122,7 +122,7 @@ def header(theme):
     add(s)
     s, _ = text("정민규", "Medium", 26, end + 18, 132, p["muted"])
     add(s)
-    s, _ = text("Developer across servers, the web and games", "SemiBold", 22, 72, 180, p["body"])
+    s, _ = text("Developer who keeps servers running", "SemiBold", 22, 72, 180, p["body"])
     add(s)
 
     d, _ = text_path(tagline, "Regular", tsize, tx, ty)

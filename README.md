@@ -1,7 +1,7 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-dark.svg">
-    <img alt="Jung Minkyu (정민규), developer across servers, the web and games" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-light.svg" width="100%">
+    <img alt="Jung Minkyu (정민규), developer who keeps servers running" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-light.svg" width="100%">
   </picture>
 </p>
 
@@ -13,34 +13,44 @@
 
 ### Hi, I'm Minkyu.
 
-I like building the whole thing: the screen, the server behind it, the database under it, and the cluster it runs on.
+I build services and keep them running.
 
-Lately that has meant a browser FPS, a server room simulator and a learning service for investing.
+When something breaks, I bring it back first, narrow the cause with logs and metrics, then turn the check into code so it does not happen again.
 
-When a teammate gets stuck on an error, I want to be the person they ask first.
+## How I work
 
-## What I care about
-
-- **Servers that hold up.** Breaking things on purpose (outages, slow clients) to see what fails first.
-- **Real time.** Game loops on a fixed tick, and live updates that never stall on one slow client.
-- **The whole path.** React or three.js in front, Spring Boot and PostgreSQL behind, Docker and Kubernetes to ship it.
+- **Bring it back first.** Raise the limit or roll back, then look for the cause.
+- **Find the cause in the data.** Logs, Prometheus and Grafana come before guesses.
+- **Turn checks into code.** A check a person ran by hand becomes a step in the deploy.
 
 ## Projects
 
 <p>
-  <img alt="Server Room Simulator" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/srs.webp" width="49%">
-  <img alt="FinMATE home screen" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/finmate.webp" width="49%">
+  <img alt="Grafana panel of server memory against its container limit" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/dmin-memory.webp" width="32%">
+  <img alt="Warhop main menu" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/warhop.webp" width="32%">
+  <img alt="Server Room Simulator with a disk I/O alert on web-01" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/srs.webp" width="32%">
 </p>
 
-| Project | What it is |
-| --- | --- |
-| **[Server Room Simulator](https://github.com/minkyu-k530/server-simulator-monorepository)** | A 3D server room game where you live through power and disk failures. The server runs every rule in a 100 ms tick, and cutting the worst tick from **537 ms to 28.7 ms** with 100 players kept it there. |
-| **SKALA FPS** | A fast browser FPS on three.js with no build step, made as a team. |
-| **[FinMATE](https://github.com/oh-my-finance/omf-frontend)** | A learning service for investing, from how the market works to derivatives. Profile grades come from a rule engine, not an LLM. |
-| **tradingBot** | An ETF trading bot on a broker's Open API. Limit orders only, a daily loss stop and a kill switch. |
-| **PlantGuard AI** | Failure prediction for semiconductor equipment, built with a team of four. Trained on eight machines, it warns early on machines it has never seen. |
+### D-MIN: an AI agent service on a shared Kubernetes cluster
+<sub>Team of six, I owned infrastructure and deployment. Nov to Dec 2026. Amazon EKS, RDS PostgreSQL, GitHub Actions, Prometheus, Grafana</sub>
 
-<sub>Projects without a link are not public.</sub>
+- **Memory.** The server was OOMKilled. I raised the limit to bring it back, then found a setting that left only 50Mi outside the heap and fixed it.
+- **DB history.** The server restarted for an hour. I restored the migration history and added a check to the deploy so the same mistake stops there.
+- **Auto rollback.** After each deploy, 300 seconds of metrics decide whether to roll back. A false alarm on day one led me to watch only the new Pod.
+
+### [Warhop](https://github.com/minkyu-k530/warhop-core): a browser multiplayer game I ran myself
+<sub>Started alone, one teammate joined, 262 sign-ups. Nov 2026 to now. Cloudflare Pages, Supabase, AWS EC2, Terraform</sub>
+
+- **Moving the service.** When the old host went down, I moved it to a new domain on Cloudflare Pages and EC2.
+- **Points bug.** A save function trusted the total sent by the browser. Now it only accepts the change.
+- **My mistake.** I took the server down without checking who was playing and cut a match short, so I rewrote the deploy steps.
+
+### Server Room Simulator: an educational web game about fixing server failures
+<sub>Solo, built with AI coding tools. Oct 2026. Java, Spring Boot, PostgreSQL, React</sub>
+
+- **Disk full.** Saves failed silently and 27 seconds of play were lost. Now the failure shows on screen.
+- **Broken save file.** The game would not start, so it now restores from two generations of backups.
+- **One slow player.** One player leaving froze everyone for 0.5 s. Sending to each client off the game loop brought the worst tick from 537 ms to 28.7 ms.
 
 <details>
 <summary><b>How the Server Room Simulator got under its tick budget</b></summary>
@@ -57,12 +67,25 @@ Under a 15-second load test with 100 players, the worst tick took 537 ms, five t
 
 </details>
 
+<details>
+<summary><b>Other projects</b></summary>
+<br>
+
+- **[compare-stock](https://github.com/minkyu-k530/compare-stock)** Measures how fast two stock apps feel, from network traffic without decrypting it.
+- **[FinMATE](https://github.com/oh-my-finance/omf-frontend)** A learning service for investing. Profile grades come from a rule engine, not an LLM.
+- **tradingBot** An ETF trading bot on a broker's paper-trading API. I found rate-limit errors in the logs and fixed the retries.
+- **PlantGuard AI** Failure prediction for semiconductor equipment, built with a team of four.
+
+<sub>Projects without a link are not public.</sub>
+
+</details>
+
 ## Stack
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpostgres%2Credis%2Cdocker%2Ckubernetes%2Cgithubactions%2Cgcp%2Cprometheus%2Cpython%2Cts%2Creact%2Cthreejs%2Cgit&theme=dark">
-    <img alt="Java, Spring, PostgreSQL, Redis, Docker, Kubernetes, GitHub Actions, GCP, Prometheus, Python, TypeScript, React, three.js, Git" src="https://skillicons.dev/icons?i=java%2Cspring%2Cpostgres%2Credis%2Cdocker%2Ckubernetes%2Cgithubactions%2Cgcp%2Cprometheus%2Cpython%2Cts%2Creact%2Cthreejs%2Cgit&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kubernetes%2Cdocker%2Caws%2Cterraform%2Cgithubactions%2Cprometheus%2Cgrafana%2Clinux%2Cbash%2Cpython%2Cjava%2Cspring%2Cpostgres%2Creact&theme=dark">
+    <img alt="Kubernetes, Docker, AWS, Terraform, GitHub Actions, Prometheus, Grafana, Linux, Bash, Python, Java, Spring, PostgreSQL, React" src="https://skillicons.dev/icons?i=kubernetes%2Cdocker%2Caws%2Cterraform%2Cgithubactions%2Cprometheus%2Cgrafana%2Clinux%2Cbash%2Cpython%2Cjava%2Cspring%2Cpostgres%2Creact&theme=light">
   </picture>
 </p>
 
