@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-12-18T21:59:35.606Z",
+  "window": {
+    "from": "2025-12-19",
+    "to": "2026-12-18"
+  },
+  "total": 3717,
+  "last30Days": 2251,
+  "perUser": [
+    {
+      "login": "minkyu-k530",
+      "total": 3717
+    }
+  ],
+  "busiest": {
+    "label": "December 2026",
+    "count": 1894
+  },
+  "leetcode": {
+    "solved": 390,
+    "easy": 183,
+    "medium": 177,
+    "hard": 30
+  },
+  "baekjoon": {
+    "handle": "k5until30",
+    "rating": 860,
+    "solved": 179,
+    "class": 2
+  },
+  "recent": [
+    {
+      "repo": "1000Pro-1997/AI-Quota-Tray",
+      "pushedAt": "2026-12-18T18:38:45Z"
+    },
+    {
+      "repo": "naneunmina/roulette-quiz",
+      "pushedAt": "2026-12-17T02:44:54Z"
+    },
+    {
+      "repo": "skala-fish/fish-demo",
+      "pushedAt": "2026-12-15T10:47:51Z"
+    },
+    {
+      "repo": "desktop-joy-fishing/releases",
+      "pushedAt": "2026-12-15T09:42:33Z"
+    },
+    {
+      "repo": "team-laytime/D-MIN-front",
+      "pushedAt": "2026-12-11T08:58:30Z"
+    },
+    {
+      "repo": "minkyu-k530/rpg-taikoon",
+      "pushedAt": "2026-11-27T14:48:28Z"
+    }
+  ]
+}
