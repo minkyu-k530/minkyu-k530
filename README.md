@@ -51,22 +51,47 @@ Completed **SK AI Leader Academy (SKALA) 4th Cohort** (`2026.07.14 – 2026.12.1
 
 ## Featured Projects
 
+### D-MIN · Demurrage Minimization & Berth Optimization AI Agent
+<sub>SKALA 4th Final Project · Team of 6 (Owned Infrastructure & Deployment) · Nov–Dec 2026</sub>  
+<sub><code>Amazon EKS</code> <code>RDS PostgreSQL</code> <code>GitHub Actions</code> <code>Prometheus</code> <code>Grafana</code> <code>AI Agent</code></sub>
+
+<p align="center">
+  <img alt="D-MIN — Berth scheduling & demurrage optimization motion graphic" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/dmin-motion.webp" width="100%">
+</p>
+
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <img alt="Grafana panel of server memory against its container limit" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/dmin-memory.webp" width="100%">
-      <br><br>
-      <strong>D-MIN</strong><br>
-      <sub>AI agent service on a shared Kubernetes cluster · Team of 6 (Infra & Deploy) · Nov–Dec 2026</sub>
-      <br><br>
-      <sub><code>Amazon EKS</code> <code>RDS PostgreSQL</code> <code>GitHub Actions</code> <code>Prometheus</code> <code>Grafana</code></sub>
+    <td width="50%" valign="top">
+      <strong>Product · Demurrage & Laytime AI</strong>
+      <ul>
+        <li><b>Berth optimization:</b> Evaluates 5,760 berth & sequence combinations under weather/gale constraints to cut expected demurrage (<code>$43,537 → $21,495</code>).</li>
+        <li><b>Contract & settlement AI:</b> Cross-checks charter-party clauses against SOF logs, summarizes claim disputes, and drafts counter-claim emails to shipowners.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <strong>My Role · Infrastructure & Reliability</strong>
       <ul>
         <li><b>Memory:</b> Resolved OOMKill by raising limits first, then fixing JVM heap headroom (50Mi → safe margin).</li>
         <li><b>DB history:</b> Restored broken migration history and added an automated deploy check.</li>
         <li><b>Auto rollback:</b> Scoped 300s post-deploy metric checks to new Pods only, eliminating day-one false alarms.</li>
       </ul>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+</table>
+
+<details>
+<summary><b>📈 D-MIN Observability: Grafana container memory panel</b></summary>
+<br>
+<p align="center">
+  <img alt="Grafana panel of server memory against its container limit" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/dmin-memory.webp" width="75%">
+</p>
+</details>
+
+<br>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
       <img alt="Warhop main menu" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/warhop.webp" width="100%">
       <br><br>
       <strong><a href="https://github.com/minkyu-k530/warhop-core">Warhop</a></strong><br>
@@ -79,7 +104,7 @@ Completed **SK AI Leader Academy (SKALA) 4th Cohort** (`2026.07.14 – 2026.12.1
         <li><b>Safe deploys:</b> Rewrote deploy checklist to verify active matches before restarts.</li>
       </ul>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <img alt="Server Room Simulator with a disk I/O alert on web-01" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/srs.webp" width="100%">
       <br><br>
       <strong>Server Room Simulator</strong><br>
