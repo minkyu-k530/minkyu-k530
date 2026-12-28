@@ -20,7 +20,7 @@ SKALA 첫날인 2026년 7월 14일에 만들어, 수료할 때까지의 실습�
 
 ## Completion and award
 
-<picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/graduation.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/graduation.webp 1x"><img align="right" alt="SKALA certificate of completion for Jung Minkyu, next to a photo of Minkyu holding the Key Player award gift" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/graduation.webp"></picture>
+<picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/graduation.webp 3.3333x"><source media="(min-width: 870px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/graduation-tablet.webp 1x"><source media="(min-width: 580px) and (max-width: 767px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/graduation-tablet.webp 1x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/graduation.webp 1x"><img align="right" alt="SKALA certificate of completion for Jung Minkyu, next to a photo of Minkyu holding the Key Player award gift" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/graduation.webp"></picture>
 
 I completed the 4th cohort of SK AI Leader Academy (SKALA) at the Pangyo campus.
 

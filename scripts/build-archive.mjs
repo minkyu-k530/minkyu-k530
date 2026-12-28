@@ -93,15 +93,15 @@ const content = {
 // `w` is the width the README column really has, so sizes below are close to real pixels.
 const HEADER = {
   "": {
-    w: 846, h: 246, ground: 142, dog: 1, dogRight: 22, title: [53, 46], account: 17,
+    w: 846, h: 258, ground: 142, dog: 1, dogRight: 22, title: [53, 46], account: 17,
     line: { size: 20.5, y: [95] }, numbers: { size: 32, at: [[0, 190], [282, 190], [564, 190]], note: 15, below: 26, step: 21 },
   },
   "-tablet": {
-    w: 600, h: 224, ground: 122, dog: 0.84, dogRight: 16, title: [46, 40], account: 15.5,
+    w: 600, h: 234, ground: 122, dog: 0.84, dogRight: 16, title: [46, 40], account: 15.5,
     line: { size: 17, y: [80] }, numbers: { size: 27, at: [[0, 165], [206, 165], [412, 165]], note: 14.5, below: 24, step: 20 },
   },
   "-mobile": {
-    w: 330, h: 330, ground: 152, dog: 0.75, dogRight: 14, title: [38, 38], account: 0,
+    w: 330, h: 338, ground: 152, dog: 0.75, dogRight: 14, title: [38, 38], account: 0,
     line: { size: 17.5, y: [77, 101, 131], narrow: true }, numbers: { size: 25, at: [[0, 200], [0, 252], [0, 304]], note: 14, beside: 152, step: 19 },
   },
 };
@@ -115,8 +115,8 @@ const TERMS = {
 // for one of these: same canvas, larger type, fewer words.
 const PINNED = {
   header: {
-    w: 846, h: 246, ground: 236, dog: 1.1, dogRight: 24, title: [76, 92], account: 0,
-    line: { size: 44, y: [136, 192], narrow: false, stack: true }, numbers: null,
+    w: 846, h: 258, ground: 248, dog: 1.1, dogRight: 24, title: [80, 92], account: 0,
+    line: { size: 44, y: [142, 198], narrow: false, stack: true }, numbers: null,
   },
   term: { w: 846, tile: 18, gap: 4, text: 37, top: 46, lane: 0, keyRow: 0 },
 };
@@ -247,7 +247,7 @@ function routeDown(t) {
   content.reroute.stops.forEach((s, i) => {
     out.push(stop(t, x, y(i)), type("text", s.title.join(" "), 62, y(i) + 2, 16, t.ink, -4).svg, note(s.note.join(" "), 62, y(i) + 21, 13.5, t.soft));
   });
-  return [360, y(3) + 28, out];
+  return [360, y(3) + 42, out];
 }
 
 function routeAcross(t) {
@@ -260,7 +260,7 @@ function routeAcross(t) {
     s.title.forEach((line, j) => out.push(type("text", line, x(i) - 8, y + 32 + j * 19, 15, t.ink, -4).svg));
     s.note.forEach((line, j) => out.push(note(line, x(i) - 8, y + 75 + j * 18, 13.5, t.soft)));
   });
-  return [600, y + 100, out];
+  return [600, y + 112, out];
 }
 
 // ---------------------------------------------------------------- the term, day by day
