@@ -6,7 +6,7 @@
   <source media="(max-width: 579px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-mobile-light.svg">
   <source media="(min-width: 768px) and (max-width: 869px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-mobile-light.svg">
   <source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-tablet-light.svg">
-  <img alt="SKALA Archive, minkyu-k530. SK AI Leader Academy, 4th cohort. Let sleeping dogs lie. 862 hours of training over 107 days, 3,717 GitHub contributions, and the peer-voted Key Player award. A pixel dog sleeps on a treadmill that has stopped." src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-light.svg" width="100%">
+  <img alt="SKALA Archive, minkyu-k530. SK AI Leader Academy, 4th cohort. Please let the dog sleep. 862 hours of training over 107 days, 3,717 GitHub contributions, and the peer-voted Key Player award. A pixel dog sleeps on a treadmill that has stopped." src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-light.svg" width="100%">
 </picture>
 
 <p>
@@ -16,7 +16,7 @@
 
 I opened this account on July 14, 2026, my first day at SKALA, and kept my coursework and projects here until I finished. It is a closed notebook, so I leave it as it is unless there is a good reason to open it again. Work after SKALA lives on [JungMK0720](https://github.com/JungMK0720). The dog runs there and sleeps here.
 
-SKALA 첫날인 2026년 7월 14일에 만들어, 수료할 때까지의 실습과 프로젝트를 모은 계정입니다. 다 쓴 노트를 덮어 두듯, 특별한 사유가 없으면 건드리지 않고 그대로 둡니다. SKALA 이후의 작업은 본계정 [JungMK0720](https://github.com/JungMK0720)에 있습니다. 강아지는 그곳에서 달리고, 여기서는 잡니다.
+SKALA 첫날인 2026년 7월 14일에 만든 계정으로, 수료할 때까지의 실습과 프로젝트를 모았습니다. 다 쓴 노트를 덮어 두듯, 특별한 사유가 없으면 건드리지 않고 그대로 둡니다. SKALA 이후의 작업은 본계정 [JungMK0720](https://github.com/JungMK0720)에 있습니다. 강아지는 그곳에서 달리고, 여기서는 잡니다.
 
 ## Completion and award
 
@@ -39,9 +39,9 @@ I completed the 4th cohort of SK AI Leader Academy (SKALA) at the Pangyo campus.
 <sub>Final project, team of 6, Nov to Dec 2026. I handled deployment and monitoring.</sub>
 </p>
 
-D-MIN schedules port berths under weather limits and drafts reports or emails to cut wait costs.
+D-MIN schedules port berths within weather limits and drafts reports or emails to cut wait costs.
 
-- I fixed out-of-memory crashes by raising non-heap space (1.5 to 2 GiB limit, 75% to 55% heap).
+- I fixed out-of-memory crashes by raising non-heap space (memory limit from 1.5 to 2 GiB, heap from 75% to 55%).
 - I added automatic database migration checks so schema changes are verified during each deploy.
 - I narrowed the 300-second auto-rollback check so it judges only newly deployed pods.<br clear="all">
 
@@ -99,7 +99,7 @@ An AI agent plans which trucks move shared bikes where, and people keep the fina
 <sub>Prototype, Nov to Dec 2026. Map data © OpenStreetMap contributors.</sub>
 </p>
 
-SK PortWise shows ships at the liquid berths of Ulsan Port, as a 2D map and as a 3D simulation.
+SK PortWise shows ships at the liquid berths of Ulsan Port as a 2D map and a 3D simulation.
 
 - Both views run on the same simulation, so a ship is in the same place in each.
 - All ships, cargo, and schedules are made up.<br clear="all">
@@ -122,9 +122,9 @@ SK PortWise shows ships at the liquid berths of Ulsan Port, as a 2D map and as a
 <sub>Prototype, Nov 2026. The first visit downloads a 10 MB Python runtime.</sub>
 </p>
 
-Demurrage Desk turns the time a ship waits at berth into the fee its contract sets for delays.
+Demurrage Desk calculates the contract delay fee from the time a ship waits at berth.
 
-- It shows the reason for every change to a fee, and a person approves or rejects it.
+- It shows the reason for every change to a fee, and a person approves or rejects each change.
 - The Python engine runs inside the browser, so there is no server.
 - All data is made up and has no link to official SK Energy systems.<br clear="all">
 
@@ -139,7 +139,7 @@ Demurrage Desk turns the time a ship waits at berth into the fee its contract se
 - Jul: [skala_git_example](https://github.com/minkyu-k530/skala_git_example), Git basics and branches, on day one
 - Jul: [skala-spring-boot](https://github.com/minkyu-k530/skala-spring-boot), a menu picker API to learn Spring Boot
 - Aug: [skala-spring-boot-final](https://github.com/minkyu-k530/skala-spring-boot-final), a shopping mall with Spring Boot, Vue 3, JWT login, and PostgreSQL
-- Aug: [skala-python-total-prc](https://github.com/minkyu-k530/skala-python-total-prc), an async pipeline that collects 3 public APIs, validates them, and saves CSV and Parquet
+- Aug: [skala-python-total-prc](https://github.com/minkyu-k530/skala-python-total-prc), an async pipeline that collects data from 3 public APIs, validates it, and saves CSV and Parquet
 - Aug: [my-first-pr](https://github.com/minkyu-k530/my-first-pr), a first pull request with unit tests
 - Aug: skala-database, SQL and query tuning
 - Aug: [SKALA-Vue.js](https://github.com/minkyu-k530/SKALA-Vue.js), a live weather dashboard ([demo](https://skala-p062.vercel.app))

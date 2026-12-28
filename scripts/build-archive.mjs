@@ -55,7 +55,7 @@ const content = {
     account: "minkyu-k530",
     what: "SK AI Leader Academy, 4th cohort.",
     whatNarrow: ["SK AI Leader Academy,", "4th cohort."],
-    motto: "Let sleeping dogs lie.",
+    motto: "Please let the dog sleep.",
     numbers: [
       { value: "862 hours", notes: ["Training over 107 days", "Jul 14 to Dec 18, 2026"] },
       { value: "3,717", notes: ["GitHub contributions", "Private repos included"] },
@@ -74,7 +74,7 @@ const content = {
     stops: [
       { title: ["The agent drafts", "truck routes"], note: ["from live stock and", "a demand forecast"] },
       { title: ["A manager", "approves the plan"], note: ["or takes some stops", "out first"] },
-      { title: ["Drivers report", "from the field"], note: ["a blocked stop,", "a wrong bike count"] },
+      { title: ["Drivers report", "from the field"], note: ["blocked stop,", "roadwork,", "stock mismatch"] },
       { title: ["The agent replans", "what is left"], note: ["big changes go back", "for approval"] },
     ],
   },
@@ -260,7 +260,7 @@ function routeAcross(t) {
     s.title.forEach((line, j) => out.push(type("text", line, x(i) - 8, y + 32 + j * 19, 15, t.ink, -4).svg));
     s.note.forEach((line, j) => out.push(note(line, x(i) - 8, y + 75 + j * 18, 13.5, t.soft)));
   });
-  return [600, y + 112, out];
+  return [600, y + 126, out];
 }
 
 // ---------------------------------------------------------------- the term, day by day
