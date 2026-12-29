@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-12-29T01:54:52.023Z",
+  "window": {
+    "from": "2025-12-30",
+    "to": "2026-12-29"
+  },
+  "total": 3727,
+  "last30Days": 1917,
+  "perUser": [
+    {
+      "login": "minkyu-k530",
+      "total": 3727
+    }
+  ],
+  "busiest": {
+    "label": "December 2026",
+    "count": 1904
+  },
+  "leetcode": {
+    "solved": 406,
+    "easy": 190,
+    "medium": 184,
+    "hard": 32
+  },
+  "baekjoon": {
+    "handle": "k5until30",
+    "rating": 860,
+    "solved": 179,
+    "class": 2
+  },
+  "recent": [
+    {
+      "repo": "JungMK0720/JungMK0720",
+      "pushedAt": "2026-12-29T01:53:36Z"
+    },
+    {
+      "repo": "mybank-service/frontend",
+      "pushedAt": "2026-12-28T16:37:54Z"
+    },
+    {
+      "repo": "naran-finance/naran-frontend",
+      "pushedAt": "2026-12-28T15:44:56Z"
+    },
+    {
+      "repo": "desktop-joy-fishing/releases",
+      "pushedAt": "2026-12-24T13:18:40Z"
+    },
+    {
+      "repo": "1000Pro-1997/AI-Quota-Tray",
+      "pushedAt": "2026-12-19T04:09:31Z"
+    },
+    {
+      "repo": "naneunmina/roulette-quiz",
+      "pushedAt": "2026-12-17T02:44:54Z"
+    }
+  ]
+}
