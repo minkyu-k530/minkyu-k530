@@ -1,208 +1,168 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-dark.svg">
-    <img alt="Jung Minkyu (정민규), developer who keeps servers running" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-light.svg" width="100%">
-  </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark) and (min-width: 1180px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-dark.svg">
+  <source media="(prefers-color-scheme: dark) and (max-width: 579px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-mobile-dark.svg">
+  <source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 869px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-mobile-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-tablet-dark.svg">
+  <source media="(max-width: 579px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-mobile-light.svg">
+  <source media="(min-width: 768px) and (max-width: 869px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-mobile-light.svg">
+  <source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-tablet-light.svg">
+  <img alt="SKALA Archive, minkyu-k530. SK AI Leader Academy, 4th cohort. Please let the dog sleep. 862 hours of training over 107 days, 3,717 GitHub contributions, and the peer-voted Key Player award. A pixel dog sleeps on a treadmill that has stopped." src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/header-light.svg" width="100%">
+</picture>
+
+<p>
+<a href="https://github.com/JungMK0720"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/button-main-dark.svg"><img src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/button-main-light.svg" alt="Go to the main account, JungMK0720"></picture></a>
+<a href="https://jungminkyu.netlify.app/%EC%A0%95%EB%AF%BC%EA%B7%9C_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/button-portfolio-dark.svg"><img src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/button-portfolio-light.svg" alt="Portfolio PDF"></picture></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/JungMK0720"><img alt="Main GitHub — JungMK0720" src="https://img.shields.io/badge/Main%20GitHub-JungMK0720-181717?style=flat-square&logo=github&logoColor=white"></a>
-  <a href="https://jungminkyu.netlify.app/%EC%A0%95%EB%AF%BC%EA%B7%9C_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.pdf"><img alt="Portfolio (PDF)" src="https://img.shields.io/badge/Portfolio-PDF-002968?style=flat-square&logo=adobeacrobatreader&logoColor=white"></a>
-  <a href="https://leetcode.com/u/MKJung/"><img alt="LeetCode MKJung" src="https://img.shields.io/badge/LeetCode-MKJung-002968?style=flat-square&logo=leetcode&logoColor=white"></a>
-  <a href="https://solved.ac/u/k5until30"><img alt="Baekjoon k5until30 on solved.ac" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fminkyu-k530%2Fminkyu-k530%2Foutput%2Fboj.json&style=flat-square&cacheSeconds=21600"></a>
-  <img alt="SKALA 4th Key Player" src="https://img.shields.io/badge/SKALA%204th-Key%20Player%20%F0%9F%8F%86-0B4EA2?style=flat-square">
-</p>
+I opened this account on July 14, 2026, my first day at SKALA, and kept my coursework and projects here until I finished. It is a closed notebook, so I leave it as it is unless there is a good reason to open it again. Work after SKALA lives on [JungMK0720](https://github.com/JungMK0720). The dog runs there and sleeps here.
 
----
+SKALA 첫날인 2026년 7월 14일에 만든 계정으로, 수료할 때까지의 실습과 프로젝트를 모았습니다. 다 쓴 노트를 덮어 두듯, 특별한 사유가 없으면 건드리지 않고 그대로 둡니다. SKALA 이후의 작업은 본계정 [JungMK0720](https://github.com/JungMK0720)에 있습니다. 강아지는 그곳에서 달리고, 여기서는 잡니다.
 
-### Hi, I'm Minkyu.
+## Completion and award
 
-I build services and keep them running.  
-When something breaks, I bring it back first, narrow the cause with logs and metrics, then turn the check into code so it does not happen again.
+<picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/graduation.webp 3.3333x"><source media="(min-width: 870px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/graduation-tablet.webp 1x"><source media="(min-width: 580px) and (max-width: 767px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/graduation-tablet.webp 1x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/graduation.webp 1x"><img align="right" alt="SKALA certificate of completion for Jung Minkyu, next to a photo of Minkyu holding the Key Player award gift" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/graduation.webp"></picture>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <strong>01 · Bring it back first</strong><br>
-      <sub>Raise the limit or roll back immediately to restore service, then investigate the root cause.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <strong>02 · Find the cause in data</strong><br>
-      <sub>Logs, Prometheus, and Grafana metrics come before guesses.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <strong>03 · Turn checks into code</strong><br>
-      <sub>Every manual recovery check becomes an automated gate in the deploy pipeline.</sub>
-    </td>
-  </tr>
-</table>
+I completed the 4th cohort of SK AI Leader Academy (SKALA) at the Pangyo campus.
 
----
+- The program ran 862 hours over 107 days: 477 hours of courses, 49 hours of lectures from industry practitioners and domain experts, and 336 hours of projects.
+- Class 2 voted me Key Player (내 동료가 뽑은 최고의 동료상), the award for the best teammate.<br clear="all">
 
-## SKALA 4th · Graduation & Key Player Award
+## Projects
 
-Completed **SK AI Leader Academy (SKALA) 4th Cohort** (`2026.07.14 – 2026.12.18`, **862 hours / 107 days**) covering AI, Cloud, MSA, and production team projects — and received the **Key Player Award (내 동료가 뽑은 최고의 동료상, Class 2)**.
+### [D-MIN](https://github.com/team-laytime/D-MIN-front)
 
-<p align="center">
-  <img alt="SKALA 4th Certificate and Key Player Award — Jung Minkyu (정민규)" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/skala-award-card.webp" width="100%">
-</p>
+<a href="https://github.com/team-laytime/D-MIN-front"><picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/dmin.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/dmin.webp 1x"><img align="right" alt="D-MIN comparing three berth plans by expected waiting cost, with a timeline of ships below" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/dmin.webp"></picture></a>
 
----
-
-## Featured Projects
-
-### D-MIN · Demurrage Minimization & Berth Optimization AI Agent
-<sub>SKALA 4th Final Project · Team of 6 (Owned Infrastructure & Deployment) · Nov–Dec 2026</sub>  
-<sub><code>Amazon EKS</code> <code>RDS PostgreSQL</code> <code>GitHub Actions</code> <code>Prometheus</code> <code>Grafana</code> <code>AI Agent</code></sub>
-
-<p align="center">
-  <img alt="D-MIN — Berth scheduling & demurrage optimization motion graphic" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/dmin-motion.webp" width="100%">
-</p>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Product · Demurrage & Laytime AI</strong>
-      <ul>
-        <li><b>Berth optimization:</b> Evaluates 5,760 berth & sequence combinations under weather/gale constraints to cut expected demurrage (<code>$43,537 → $21,495</code>).</li>
-        <li><b>Contract & settlement AI:</b> Cross-checks charter-party clauses against SOF logs, summarizes claim disputes, and drafts counter-claim emails to shipowners.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <strong>My Role · Infrastructure & Reliability</strong>
-      <ul>
-        <li><b>Memory:</b> Resolved OOMKill by raising limits first, then fixing JVM heap headroom (50Mi → safe margin).</li>
-        <li><b>DB history:</b> Restored broken migration history and added an automated deploy check.</li>
-        <li><b>Auto rollback:</b> Scoped 300s post-deploy metric checks to new Pods only, eliminating day-one false alarms.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<details>
-<summary><b>📈 D-MIN Observability: Grafana container memory panel</b></summary>
+<p>
+<a href="https://github.com/team-laytime/D-MIN-front"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/button-frontend-dark.svg"><img src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/button-frontend-light.svg" alt="View the D-MIN frontend repository on GitHub"></picture></a>
 <br>
-<p align="center">
-  <img alt="Grafana panel of server memory against its container limit" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/dmin-memory.webp" width="75%">
-</p>
-</details>
-
-<br>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img alt="Warhop main menu" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/warhop.webp" width="100%">
-      <br><br>
-      <strong><a href="https://github.com/minkyu-k530/warhop-core">Warhop</a></strong><br>
-      <sub>Browser multiplayer game operated live · 262 sign-ups · Nov 2026–Now</sub>
-      <br><br>
-      <sub><code>Cloudflare Pages</code> <code>Supabase</code> <code>AWS EC2</code> <code>Terraform</code></sub>
-      <ul>
-        <li><b>Zero-downtime migration:</b> Moved the live service to a new domain on Cloudflare Pages & EC2 when the old host went down.</li>
-        <li><b>Points integrity:</b> Changed save API from trusting client totals to server-verified deltas.</li>
-        <li><b>Safe deploys:</b> Rewrote deploy checklist to verify active matches before restarts.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <img alt="Server Room Simulator with a disk I/O alert on web-01" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/srs.webp" width="100%">
-      <br><br>
-      <strong>Server Room Simulator</strong><br>
-      <sub>Educational web game about fixing server failures · Solo · Oct 2026</sub>
-      <br><br>
-      <sub><code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>React</code></sub>
-      <ul>
-        <li><b>Disk full:</b> Surfaced silent save failures immediately so 27s of progress is never lost unseen.</li>
-        <li><b>Corrupted saves:</b> Added automatic recovery across two generations of rolling backups.</li>
-        <li><b>Tick budget:</b> Moved client sends off the tick loop, cutting worst tick from <b>537 ms → 28.7 ms</b>.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<details>
-<summary><b>📊 Benchmark: How Server Room Simulator got under its 100 ms tick budget</b></summary>
-<br>
-
-Under a 15-second load test with 100 players, the worst tick took **537 ms**, five times the 100 ms budget. Sending updates to clients happened on the tick thread, so one slow client held up the whole game. Moving those sends off the tick thread brought the worst tick down to **28.7 ms**, with no tick over budget.
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/srs-chart-dark.svg">
-    <img alt="Max tick time with 100 players: 537 ms before, 28.7 ms after moving sends off the tick thread" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/srs-chart-light.svg" width="65%">
-  </picture>
+<sub>Final project, team of 6, Nov to Dec 2026. I handled deployment and monitoring.</sub>
 </p>
 
-</details>
+D-MIN schedules port berths within weather limits and drafts reports or emails to cut wait costs.
 
-<details>
-<summary><b>🗂️ More Projects & SKALA Archive</b></summary>
-<br>
+- I fixed out-of-memory crashes by raising non-heap space (memory limit from 1.5 to 2 GiB, heap from 75% to 55%).
+- I added automatic database migration checks so schema changes are verified during each deploy.
+- I narrowed the 300-second auto-rollback check so it judges only newly deployed pods.<br clear="all">
 
-| Project | Category | Summary |
-| --- | --- | --- |
-| **[skala_seoul_bike](https://github.com/minkyu-k530/skala_seoul_bike)** | `SKALA Capstone` | Seoul bike rebalancing optimization with OR-Tools, RAG MCP, and AI Agent |
-| **[sk-portwise](https://github.com/minkyu-k530/sk-portwise)** | `SKALA Project` | SK Ulsan liquid terminal & vessel operations platform (2D map + 3D simulation) |
-| **[demurrage-desk](https://github.com/minkyu-k530/demurrage-desk)** | `SKALA Project` | Maritime demurrage calculator prototype running a Python engine in-browser (Pyodide) |
-| **[SKALA-Agile-MSA](https://github.com/minkyu-k530/SKALA-Agile-MSA)** | `SKALA Team` | Agile MSA team project & ML pipeline |
-| **[compare-stock](https://github.com/minkyu-k530/compare-stock)** | `Performance` | Measures perceived latency of stock trading apps via non-decrypting network analysis |
-| **[FinMATE](https://github.com/oh-my-finance/omf-frontend)** | `Fintech` | Investment learning service with rule-engine based profile grading |
-| **tradingBot** | `Private` | ETF paper-trading bot; diagnosed rate-limit errors in logs and hardened retry logic |
-| **PlantGuard AI** | `Private` | Semiconductor equipment failure prediction built with a team of four |
-
-<sub>Coursework repositories from SKALA (`DevOps`, `Spring Boot`, `Database`, `Python`, `Vue.js`, `Git`) are labeled with <code>skala</code> topics and archived for reference.</sub>
-
-</details>
-
----
-
-## Tech Stack
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kubernetes%2Cdocker%2Caws%2Cterraform%2Cgithubactions%2Cprometheus%2Cgrafana%2Clinux%2Cbash%2Cpython%2Cjava%2Cspring%2Cpostgres%2Creact&theme=dark">
-    <img alt="Kubernetes, Docker, AWS, Terraform, GitHub Actions, Prometheus, Grafana, Linux, Bash, Python, Java, Spring, PostgreSQL, React" src="https://skillicons.dev/icons?i=kubernetes%2Cdocker%2Caws%2Cterraform%2Cgithubactions%2Cprometheus%2Cgrafana%2Clinux%2Cbash%2Cpython%2Cjava%2Cspring%2Cpostgres%2Creact&theme=light">
-  </picture>
+<p>
+<img src="https://img.shields.io/badge/Amazon%20EKS-2D333B?style=flat-square" alt="Amazon EKS">
+<img src="https://img.shields.io/badge/Kubernetes-2D333B?style=flat-square&logo=kubernetes&logoColor=FFFFFF" alt="Kubernetes">
+<img src="https://img.shields.io/badge/PostgreSQL%20%28RDS%29-2D333B?style=flat-square&logo=postgresql&logoColor=FFFFFF" alt="PostgreSQL RDS">
+<img src="https://img.shields.io/badge/GitHub%20Actions-2D333B?style=flat-square&logo=githubactions&logoColor=FFFFFF" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/Prometheus-2D333B?style=flat-square&logo=prometheus&logoColor=FFFFFF" alt="Prometheus">
+<img src="https://img.shields.io/badge/Grafana-2D333B?style=flat-square&logo=grafana&logoColor=FFFFFF" alt="Grafana">
 </p>
 
----
+### [Seoul Bike Rebalancing](https://github.com/minkyu-k530/skala_seoul_bike)
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (min-width: 1180px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/reroute-dark.svg">
+  <source media="(prefers-color-scheme: dark) and (max-width: 579px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/reroute-mobile-dark.svg">
+  <source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 869px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/reroute-mobile-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/reroute-tablet-dark.svg">
+  <source media="(max-width: 579px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/reroute-mobile-light.svg">
+  <source media="(min-width: 768px) and (max-width: 869px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/reroute-mobile-light.svg">
+  <source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/reroute-tablet-light.svg">
+  <img align="right" alt="How a plan moves: the agent drafts truck routes, a manager approves, drivers report from the field, and the agent replans what is left. Big changes go back for approval." src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/reroute-light.svg">
+</picture>
+
+<p>
+<a href="https://github.com/minkyu-k530/skala_seoul_bike"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/button-code-dark.svg"><img src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/button-code-light.svg" alt="View the Seoul Bike Rebalancing code on GitHub"></picture></a>
+<br>
+<sub>AI capstone, team of 6, Oct 2026. I built the agent workflow and the dispatch screens.</sub>
+</p>
+
+An AI agent plans which trucks move shared bikes where, and people keep the final say.
+
+- Every plan waits for a manager, who can approve it, reject it, or take stops out first.
+- When a driver reports a problem at a stop, the agent replans only that truck's remaining route.<br clear="all">
+
+<p>
+<img src="https://img.shields.io/badge/LangGraph-2D333B?style=flat-square&logo=langgraph&logoColor=FFFFFF" alt="LangGraph">
+<img src="https://img.shields.io/badge/FastAPI-2D333B?style=flat-square&logo=fastapi&logoColor=FFFFFF" alt="FastAPI">
+<img src="https://img.shields.io/badge/Spring%20Boot-2D333B?style=flat-square&logo=springboot&logoColor=FFFFFF" alt="Spring Boot">
+<img src="https://img.shields.io/badge/Vue%203-2D333B?style=flat-square&logo=vuedotjs&logoColor=FFFFFF" alt="Vue 3">
+<img src="https://img.shields.io/badge/OR--Tools-2D333B?style=flat-square" alt="OR-Tools">
+<img src="https://img.shields.io/badge/Kafka-2D333B?style=flat-square&logo=apachekafka&logoColor=FFFFFF" alt="Kafka">
+<img src="https://img.shields.io/badge/PostgreSQL-2D333B?style=flat-square&logo=postgresql&logoColor=FFFFFF" alt="PostgreSQL">
+</p>
+
+### [SK PortWise](https://minkyu-k530.github.io/sk-portwise/)
+
+<a href="https://minkyu-k530.github.io/sk-portwise/"><picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/portwise.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/portwise.webp 1x"><img align="right" alt="SK PortWise: ships and berths on a map of Ulsan Port" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/portwise.webp"></picture></a>
+
+<p>
+<a href="https://minkyu-k530.github.io/sk-portwise/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/button-demo-dark.svg"><img src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/button-demo-light.svg" alt="Open the SK PortWise live demo"></picture></a>
+<a href="https://github.com/minkyu-k530/sk-portwise"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/button-code-dark.svg"><img src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/button-code-light.svg" alt="View the SK PortWise code on GitHub"></picture></a>
+<br>
+<sub>Prototype, Nov to Dec 2026. Map data © OpenStreetMap contributors.</sub>
+</p>
+
+SK PortWise shows ships at the liquid berths of Ulsan Port as a 2D map and a 3D simulation.
+
+- Both views run on the same simulation, so a ship is in the same place in each.
+- All ships, cargo, and schedules are made up.<br clear="all">
+
+<p>
+<img src="https://img.shields.io/badge/JavaScript-2D333B?style=flat-square&logo=javascript&logoColor=FFFFFF" alt="JavaScript">
+<img src="https://img.shields.io/badge/three.js-2D333B?style=flat-square&logo=threedotjs&logoColor=FFFFFF" alt="three.js">
+<img src="https://img.shields.io/badge/Leaflet-2D333B?style=flat-square&logo=leaflet&logoColor=FFFFFF" alt="Leaflet">
+<img src="https://img.shields.io/badge/Node.js-2D333B?style=flat-square&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js">
+</p>
+
+### [Demurrage Desk](https://minkyu-k530.github.io/demurrage-desk/)
+
+<a href="https://minkyu-k530.github.io/demurrage-desk/"><picture><source media="(min-width: 1180px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/demurrage.webp 3.3333x"><source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/demurrage.webp 1x"><img align="right" alt="Demurrage Desk: a week of ships by berth, with the time and cost of waiting for each" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/shots/demurrage.webp"></picture></a>
+
+<p>
+<a href="https://minkyu-k530.github.io/demurrage-desk/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/button-demo-dark.svg"><img src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/button-demo-light.svg" alt="Open the Demurrage Desk live demo"></picture></a>
+<a href="https://github.com/minkyu-k530/demurrage-desk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/button-code-dark.svg"><img src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/button-code-light.svg" alt="View the Demurrage Desk code on GitHub"></picture></a>
+<br>
+<sub>Prototype, Nov 2026. The first visit downloads a 10 MB Python runtime.</sub>
+</p>
+
+Demurrage Desk calculates the contract delay fee from the time a ship waits at berth.
+
+- It shows the reason for every change to a fee, and a person approves or rejects each change.
+- The Python engine runs inside the browser, so there is no server.
+- All data is made up and has no link to official SK Energy systems.<br clear="all">
+
+<p>
+<img src="https://img.shields.io/badge/Python-2D333B?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python">
+<img src="https://img.shields.io/badge/Pyodide-2D333B?style=flat-square" alt="Pyodide">
+<img src="https://img.shields.io/badge/JavaScript-2D333B?style=flat-square&logo=javascript&logoColor=FFFFFF" alt="JavaScript">
+</p>
+
+## Course labs
+
+- Jul: [skala_git_example](https://github.com/minkyu-k530/skala_git_example), Git basics and branches, on day one
+- Jul: [skala-spring-boot](https://github.com/minkyu-k530/skala-spring-boot), a menu picker API to learn Spring Boot
+- Aug: [skala-spring-boot-final](https://github.com/minkyu-k530/skala-spring-boot-final), a shopping mall with Spring Boot, Vue 3, JWT login, and PostgreSQL
+- Aug: [skala-python-total-prc](https://github.com/minkyu-k530/skala-python-total-prc), an async pipeline that collects data from 3 public APIs, validates it, and saves CSV and Parquet
+- Aug: [my-first-pr](https://github.com/minkyu-k530/my-first-pr), a first pull request with unit tests
+- Aug: skala-database, SQL and query tuning
+- Aug: [SKALA-Vue.js](https://github.com/minkyu-k530/SKALA-Vue.js), a live weather dashboard ([demo](https://skala-p062.vercel.app))
+- Sep: [SKALA-Agile-MSA](https://github.com/minkyu-k530/SKALA-Agile-MSA), a team project that predicts faults in semiconductor etch tools
+- Oct: [myfirst-api-server](https://github.com/minkyu-k530/myfirst-api-server), a Spring Boot API deployed with Docker and Kubernetes
 
 ## Activity
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/output/calendar-dark.svg">
-    <img alt="Contributions in the last year" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/output/calendar-light.svg" width="100%">
-  </picture>
-</p>
+Every day of the program, one square each, private repositories included.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/output/stats-dark.svg">
-    <img alt="Activity in the last 12 months" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/output/stats-light.svg" width="49%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/output/recent-dark.svg">
-    <img alt="Recently pushed public repositories" src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/output/recent-light.svg" width="49%">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark) and (min-width: 1180px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/term-dark.svg">
+  <source media="(prefers-color-scheme: dark) and (max-width: 579px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/term-mobile-dark.svg">
+  <source media="(prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 869px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/term-mobile-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/term-tablet-dark.svg">
+  <source media="(max-width: 579px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/term-mobile-light.svg">
+  <source media="(min-width: 768px) and (max-width: 869px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/term-mobile-light.svg">
+  <source media="(max-width: 1179px)" srcset="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/term-tablet-light.svg">
+  <img alt="3,717 GitHub contributions from July 14 to December 18, 2026, one square per day. Course labs run from July to October, the AI capstone in October, and the final project in November and December, the busiest stretch." src="https://raw.githubusercontent.com/minkyu-k530/minkyu-k530/main/assets/term-light.svg" width="100%">
+</picture>
 
----
+## Also here
 
-## About & Awards
+[warhop-core](https://github.com/minkyu-k530/warhop-core), server code from a browser FPS. [bank-api-practice](https://github.com/minkyu-k530/bank-api-practice), a bank account exercise. [rpg-taikoon](https://github.com/minkyu-k530/rpg-taikoon), a 3D snack bar game. [compare-stock](https://github.com/minkyu-k530/compare-stock), a speed comparison of stock trading apps. [voucher-guide](https://github.com/minkyu-k530/voucher-guide), a guide page for vouchers.
 
-- **Training** SK AI Leader Academy (SKALA) 4th Cohort — Completed (`2026.07.14 – 2026.12.18`, 862 hrs)
-- **Education** Myongji University, B.S. in Applied Software (`Aug 2026`)
-- **Certifications** Engineer Information Processing (정보처리기사), Big Data Analysis Engineer (빅데이터분석기사), SQLD, ADsP
-- **Awards**
-  - **Key Player Award (내 동료가 뽑은 최고의 동료상)**, SKALA 4th Cohort, Class 2 (`2026.12`)
-  - Excellence Award, Cultureland pre-mission, 3rd of 100 (`2026`)
-  - Best Award, Business Model Competition for TrustBuilder, 1st of 27 (`2026`)
-  - Best Active Participant Award, MJ Major Mentors (`2025`)
-  - Excellence Award, Korean Tutoring, Team Leader (`2024`)
-
-<br>
-
-<p align="center">
-  <sub>Activity cards are redrawn every night by <a href="https://github.com/minkyu-k530/minkyu-k530/blob/main/.github/workflows/profile.yml">a GitHub Actions workflow</a>.</sub>
-</p>
+<sub>The sleeping dog is from [PawMill](https://github.com/JungMK0720/PawMill), an app that logs work hours on its own.</sub>
